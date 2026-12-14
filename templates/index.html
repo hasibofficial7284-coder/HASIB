@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0b0c0a">
-<title>FTC GLORY • Live Indexer & Control Center</title>
+<title>HASIB GUILD GLORY • Live Indexer & Control Center</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <style>
@@ -54,7 +54,7 @@ button,input,a{font:inherit}button{cursor:pointer}
 .panel-head h2{font-size:13px;font-weight:900;letter-spacing:.6px;text-transform:uppercase;color:#fffbf4;display:flex;align-items:center;gap:8px}
 .panel-head h2 i{color:var(--gold)}
 
-/* Guild Indexer Rows (Name first -> Guild ID below) */
+/* Guild Indexer Rows */
 .guild-indexer-list{display:grid;gap:10px}
 .gi-card{border:1px solid var(--line);border-radius:13px;padding:13px;background:#0e0f0c;transition:.2s}
 .gi-card:hover{border-color:rgba(226,192,109,.34)}
@@ -90,7 +90,7 @@ button,input,a{font:inherit}button{cursor:pointer}
 .chart-svg-box svg{width:100%;height:112px;display:block}
 .chart-foot{display:flex;justify-content:space-between;font:700 9.5px JetBrains Mono,monospace;color:var(--muted);margin-top:4px}
 
-/* Main Content: Indexer Accounts + Activity Log */
+/* Main Content */
 .content{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.95fr);gap:14px}
 .filters{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .ftab{padding:5px 10px;border-radius:8px;background:#0e0f0c;border:1px solid var(--line);color:var(--dim);font-size:11px;font-weight:750}
@@ -123,7 +123,7 @@ button,input,a{font:inherit}button{cursor:pointer}
 .log.info{color:#cbd2c4}.log.success{color:var(--green)}.log.warning{color:var(--amber)}.log.error{color:var(--red)}
 .empty{padding:30px 14px;text-align:center;color:var(--muted);border:1px dashed var(--line2);border-radius:12px}
 
-/* Launch / Add Modals */
+/* Modals */
 .overlay{position:fixed;inset:0;z-index:20;display:none;place-items:center;background:rgba(5,6,5,.82);backdrop-filter:blur(8px);padding:16px}
 .overlay.show{display:grid}
 .dialog{width:min(420px,100%);padding:22px;border:1px solid var(--line2);border-radius:18px;background:linear-gradient(160deg,#181914,#10110d);box-shadow:0 28px 80px rgba(0,0,0,.75)}
@@ -144,9 +144,9 @@ button,input,a{font:inherit}button{cursor:pointer}
 <div class="wrap">
   <header class="top">
     <div class="brand">
-      <div class="logo"><img src="../assets/guild-emblem.png?v=3" alt=""></div>
+      <div class="logo"><img src="../assets/guild-emblem.png?v=3" alt="HASIB GUILD GLORY Logo"></div>
       <div>
-        <div class="brand-row"><h1>FTC <span>GLORY INDEXER</span></h1><span class="live-pill"><i></i>LIVE</span></div>
+        <div class="brand-row"><h1>HASIB <span>GUILD GLORY</span></h1><span class="live-pill"><i></i>LIVE</span></div>
         <p>Live clan telemetry, weekly glory growth chart &amp; bot match indexer</p>
       </div>
     </div>
@@ -335,7 +335,7 @@ function renderGuildIndexer(){
     <div class="gi-card">
       <div class="gi-top">
         <div class="gi-left">
-          <div class="gi-av"><img src="../assets/guild-emblem.png?v=3" alt=""><span>LV.${lv}</span></div>
+          <div class="gi-av"><img src="../assets/guild-emblem.png?v=3" alt="HASIB GUILD GLORY Logo"><span>LV.${lv}</span></div>
           <div style="min-width:0">
             <div class="gi-name">${esc(name)}</div>
             <div class="gi-id">Guild ID: ${esc(cid)}</div>
@@ -619,4 +619,4 @@ setInterval(()=>{ if(document.visibilityState === "visible") load(); }, 2500);
 document.addEventListener("visibilitychange", ()=>{ if(document.visibilityState === "visible") load(); });
 </script>
 </body>
-</html>
+  </html>
